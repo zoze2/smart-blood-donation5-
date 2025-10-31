@@ -1,0 +1,113 @@
+# smart-blood-donation5-
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>منصة التبرع الذكي بالدم</title>
+<style>
+body { font-family:'Segoe UI',sans-serif; margin:0; background:#f0f0f0; }
+header { background:white; padding:1rem; text-align:center; box-shadow:0 2px 5px rgba(0,0,0,0.1);}
+nav a { margin:0 1rem; cursor:pointer; text-decoration:none; color:#333; font-weight:500; }
+nav a:hover { color:#e63946; }
+section { display:none; padding:2rem; max-width:1200px; margin:2rem auto; }
+.active { display:block; }
+.hero { background:linear-gradient(135deg,#667eea,#764ba2); color:white; padding:3rem; border-radius:10px; }
+.hero-content { display:flex; align-items:center; gap:2rem; flex-wrap:wrap; }
+.hero-text { flex:1; min-width:300px; }
+.hero-image { flex:1; min-width:300px; text-align:center; }
+.hero-image img { width:100%; max-width:450px; border-radius:15px; box-shadow:0 10px 30px rgba(0,0,0,0.3); }
+.features, .how-it-works { background:white; padding:2rem; border-radius:10px; margin-top:2rem; box-shadow:0 5px 15px rgba(0,0,0,0.1);}
+.feature-card, .step { background:linear-gradient(135deg,#667eea,#764ba2); color:white; padding:1rem; border-radius:10px; margin:1rem 0;}
+input,select,button { margin:0.5rem 0; padding:0.7rem; border-radius:5px; border:1px solid #ccc; width:100%; box-sizing:border-box; }
+button { background:#e63946; color:white; border:none; cursor:pointer; }
+button:hover { background:#d62839; }
+footer { background:#1a1a2e; color:white; padding:2rem; text-align:center; margin-top:2rem; border-radius:10px;}
+@media (max-width: 768px) {
+  .hero-content { flex-direction: column; }
+}
+</style>
+</head>
+<body>
+
+<header>
+<nav>
+<a onclick="showSection('home')">الرئيسية</a>
+<a onclick="showSection('features')">المميزات</a>
+<a onclick="showSection('how-it-works')">كيف يعمل</a>
+<a onclick="showSection('login')">تسجيل دخول</a>
+<a onclick="showSection('register')">تسجيل جديد</a>
+</nav>
+</header>
+
+<!-- Home -->
+<section id="home" class="active">
+<div class="hero">
+<div class="hero-content">
+<div class="hero-text">
+<h1>احفظ حياة.. تبرع بالدم</h1>
+<p>منصة ذكية تربط المتبرعين بالدم مع المستشفيات وبنوك الدم باستخدام GPS لإنقاذ الأرواح</p>
+</div>
+<div class="hero-image">
+<img src="https://images.unsplash.com/photo-1615461066159-fea0960485d5?w=600&h=500&fit=crop" alt="التبرع بالدم">
+</div>
+</div>
+</div>
+</section>
+
+<!-- Features -->
+<section id="features">
+<h2>مميزات المنصة</h2>
+<div class="feature-card">📍 تتبع GPS ذكي - يربطك بأقرب متبرع في ثوانٍ</div>
+<div class="feature-card">🔔 إشعارات فورية - تنبيهات مباشرة عند الحاجة للدم</div>
+<div class="feature-card">🏥 ربط مع المستشفيات وبنوك الدم</div>
+<div class="feature-card">📊 لوحة تحكم شاملة للإحصائيات والمتابعة</div>
+<div class="feature-card">🔒 أمان وخصوصية البيانات الشخصية</div>
+<div class="feature-card">⚡ استجابة سريعة للحالات الطارئة</div>
+</section>
+
+<!-- How It Works -->
+<section id="how-it-works">
+<h2>كيف يعمل النظام</h2>
+<div class="step">1️⃣ التسجيل - سجل حسابك كمتبرع أو مستشفى</div>
+<div class="step">2️⃣ تفعيل الموقع - استخدم GPS لإيجاد أقرب متبرع</div>
+<div class="step">3️⃣ طلب الدم - المستشفى يرسل الطلب مع الفصيلة والكمية</div>
+<div class="step">4️⃣ الإشعار - المتبرعون المناسبون يستلمون إشعار</div>
+<div class="step">5️⃣ التبرع - التواصل مع المستشفى والتبرع</div>
+<div class="step">6️⃣ إنقاذ حياة - تسجيل التبرع وإنقاذ حياة</div>
+</section>
+
+<!-- Login -->
+<section id="login">
+<h2>تسجيل الدخول</h2>
+<input type="email" placeholder="البريد الإلكتروني">
+<input type="password" placeholder="كلمة المرور">
+<button>تسجيل دخول</button>
+</section>
+
+<!-- Register -->
+<section id="register">
+<h2>تسجيل جديد</h2>
+<select>
+<option value="donor">متبرع</option>
+<option value="hospital">مستشفى</option>
+</select>
+<input type="text" placeholder="الاسم الكامل">
+<input type="email" placeholder="البريد الإلكتروني">
+<input type="password" placeholder="كلمة المرور">
+<button>تسجيل</button>
+</section>
+
+<footer>
+&copy; 2025 منصة التبرع الذكي بالدم. جميع الحقوق محفوظة.
+</footer>
+
+<script>
+function showSection(id){
+  document.querySelectorAll('section').forEach(sec=>sec.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+}
+</script>
+
+</body>
+</html>
